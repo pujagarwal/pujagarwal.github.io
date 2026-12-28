@@ -2,237 +2,446 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Puja Agarwal</title>
-<meta name="claude:search" content="Personal career website for Puja Agarwal, a mixed-methods UX researcher with data skills. Visitors browse selected work by type, follow links to publications, read the full CV and find contact links. Light page with a large serif name, white cards and an illustrated map of skills. Also known as a portfolio or online resume.">
-<meta name="description" content="Puja Agarwal is a mixed-methods UX researcher in Oregon focused on inclusive design, with strong data and software development skills.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23a81f57'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='white'%3EPA%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+<meta name="claude:search" content="A one-page professional website for a mixed-methods UX researcher: neutral off-white page with dark text and a calm plum accent, a round portrait and highlight badges, key figures, what she does, a filterable portfolio of detailed case studies, an experience timeline, publications, her story and interests, and contact links. Academic personal site or online portfolio and CV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Lora:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#fbf3f5,#1c1020);--card:light-dark(#fff,#2a1a2f);--ink:light-dark(#2b1230,#f8ecf3);--soft:light-dark(#67506b,#cbb5cc);
---line:light-dark(#ecdbe3,#47304d);--berry:light-dark(#a81f57,#ff8ab4);--berrybg:light-dark(#fbdde8,#53203c);
---teal:light-dark(#0f6b70,#79d3d2);--tealbg:light-dark(#d5eeed,#15444a);--sun:light-dark(#8a5200,#ffc772);--sunbg:light-dark(#ffe7bd,#573a12);
---deep:light-dark(#3a1640,#3a1c42);
---serif:"Instrument Serif",Georgia,serif}
+--bg:light-dark(#f7f6f3,#161616);
+--card:light-dark(#ffffff,#1f1f1f);
+--ink:light-dark(#1c1c1c,#ececea);
+--soft:light-dark(#5b5b58,#a9a9a5);
+--line:light-dark(#e2e0db,#343432);
+--tint:light-dark(#efeeea,#2a2a28);
+--acc:light-dark(#874065,#e4a8c6);
+--acct:light-dark(#f6edf1,#33242c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:92px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--berry);outline-offset:3px}
-.wrap{max-width:1180px;margin:auto;padding-inline:max(16px,3vw)}
-.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;z-index:9;background:var(--card);padding:10px}
-header{position:sticky;top:12px;z-index:5}
-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 8px 6px 20px;margin-top:12px;box-shadow:0 8px 28px -16px #2b123066}
-nav a{text-decoration:none;font-weight:600;font-size:15px;border-radius:99px;padding:0 14px;min-height:44px;display:inline-flex;align-items:center}
-nav .me{padding:0;font-size:16px;white-space:nowrap}
-nav div{display:flex}
-nav div a:hover{background:var(--berrybg)}
-h1,h2,h3,p,ul{margin:0}
-h1,h2{font-family:var(--serif);font-weight:400;line-height:1.05;text-wrap:balance}
-h1{font-size:clamp(52px,7.4vw,84px);letter-spacing:-.02em}
-h2{font-size:clamp(36px,4.4vw,50px);letter-spacing:-.01em}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(16px,3vw,44px);align-items:center;padding-block:clamp(28px,4vw,56px)}
-.role{font:italic 25px/1.25 var(--serif);margin-top:10px;color:var(--berry)}
-.lede{font-size:18.5px;margin-top:20px;color:var(--soft);max-width:33em}
-.lede b{color:var(--ink);font-weight:600}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:99px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--card)}
-.btn.main{background:var(--berry);border-color:var(--berry);color:light-dark(#fff,#2b1230)}
-.btn:hover{border-color:var(--berry)}
-.map{width:100%;height:auto;display:block;font-family:Figtree,system-ui,sans-serif;overflow:visible}
-.map text{fill:var(--ink);font-size:16px;font-weight:500}
-.map .hub text{font-weight:700;font-size:17px;text-anchor:middle}
-.map path{fill:none;stroke-width:2;opacity:.5}
-.d{--c:var(--berry);--cb:var(--berrybg)}.u{--c:var(--teal);--cb:var(--tealbg)}.s{--c:var(--sun);--cb:var(--sunbg)}
-.p{--c:var(--ink);--cb:var(--line)}
-.map .hub circle{fill:var(--cb);stroke:var(--c);stroke-width:2}
-.map .leaf circle{fill:var(--c)}.map path{stroke:var(--c)}
-.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--deep);color:#fff;border-radius:26px;padding:clamp(22px,3vw,36px) 0}
-.nums div{padding-inline:clamp(16px,2.4vw,30px);border-left:1px solid #ffffff2e}
-.nums div:first-child{border:0}
-.nums b{display:block;font:400 clamp(44px,5.4vw,64px)/1 var(--serif)}
-.nums span{display:block;margin-top:8px;color:#f0dcea;font-size:15.5px;line-height:1.45}
-section{padding-top:clamp(56px,7.5vw,96px)}
-.head{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:end;justify-content:space-between;margin-bottom:24px}
-.filters{display:flex;flex-wrap:wrap;gap:6px}
-.filters button{font:600 15px Figtree,system-ui,sans-serif;color:var(--ink);min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);cursor:pointer}
-.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.work article{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,2.6vw,30px);display:flex;flex-direction:column;gap:12px}
-.wide{grid-column:1/-1}.wide p{max-width:78ch}.links{display:flex;flex-wrap:wrap;gap:4px 24px}
-.work article[hidden]{display:none}
-.tag{align-self:start;background:var(--cb);color:var(--c);font-weight:600;font-size:14px;border-radius:99px;padding:4px 12px}
-h3{font-size:21px;line-height:1.25;font-weight:600;text-wrap:balance}
-.work p{color:var(--soft)}
-.work .res{color:var(--ink);font-weight:600}
-.work small{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:14.5px;color:var(--soft)}
-.read{font-weight:600;color:var(--berry);align-self:start;padding-block:6px}
-.papers{list-style:none;padding:4px clamp(20px,2.6vw,30px);background:var(--card);border:1px solid var(--line);border-radius:24px}
-.papers li{display:grid;grid-template-columns:90px minmax(0,1fr);gap:4px 20px;padding-block:20px;border-top:1px solid var(--line)}.papers li:first-child{border:0}
-.yr{font:400 30px/1 var(--serif);color:var(--berry)}
-.papers a{text-decoration-color:var(--line);text-underline-offset:4px}.papers a:hover{text-decoration-color:var(--berry)}
-.papers p{color:var(--soft);margin-top:6px}.papers p b{color:var(--ink)}.papers .venue{color:var(--ink);font-size:15.5px}
-.job{display:grid;grid-template-columns:230px minmax(0,1fr);gap:8px 36px;padding-block:28px;border-top:1px solid var(--line)}
-.job time,.job .org{display:block}
-.job .when{color:var(--soft);font-size:15.5px}
-.job .org{color:var(--berry);font-weight:600;margin-top:2px}
-.job ul{padding-left:18px;margin-top:12px;max-width:74ch}
-.job li{margin-top:8px}.job li::marker{color:var(--berry)}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:18px;margin-top:18px}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,2.6vw,30px)}
-.panel h3{margin-bottom:14px}
-.panel p+p{margin-top:16px}.skills{margin-top:18px}.three{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:16px 36px}.three p+p{margin:0}
-.hon{list-style:none;padding:0}.hon li+li{margin-top:8px}.hon b{font-weight:600}.panel span{color:var(--soft)}
-.contact{background:var(--deep);color:#fff;margin-top:clamp(56px,7.5vw,96px);padding-block:clamp(44px,6vw,76px) 28px}
-.contact p{color:#f0dcea;font-size:18px;margin-top:14px;max-width:36em}
-.contact .btn{background:#fff;color:#2b1230;border-color:#fff}
-.contact footer{margin-top:56px;padding-top:20px;border-top:1px solid #ffffff2e;font-size:15px;color:#f0dcea}
-@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.map{max-width:600px;margin:auto}}
-@media(max-width:700px){
-.nums{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}.nums div:nth-child(3){border:0}
-.work,.two,.three,.job,.papers li{grid-template-columns:minmax(0,1fr)}
-nav{padding-left:14px}nav div a{padding:0 8px}nav .me span{display:none}
-.map text{font-size:23px}.map .hub text{font-size:22px}.map .opt{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{header,.btns,.map,.nums,#work,.contact{display:none}body{background:#fff;color:#000;font-size:11pt}.job{break-inside:avoid;padding-block:10px}}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+img{max-width:100%}
+h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:600;line-height:1.12;margin:0}
+p{margin:0 0 12px}
+.wrap{max-width:1140px;margin:0 auto;padding-inline:max(4vw,16px)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--acc);color:#fff;padding:10px 14px;border-radius:8px;z-index:9}
+.skip:focus{left:16px}
+
+nav{position:sticky;top:0;z-index:20;background:var(--card);color:var(--ink);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:58px;flex-wrap:wrap;position:relative}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
+.brand b{font:600 18px Lora,Georgia,serif}
+.brand span{font-size:12.5px;color:var(--soft);border-left:1px solid var(--line);padding-left:12px}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav li>a,.menu summary{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;color:var(--ink);text-decoration:none;font-size:15px;border-radius:6px;cursor:pointer;list-style:none}
+nav li>a:hover,.menu summary:hover,.menu details[open] summary{background:var(--tint)}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+.drop{position:absolute;right:max(4vw,16px);top:calc(100% + 1px);width:min(400px,calc(100vw - 32px));max-height:70vh;overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.14);padding:8px}
+.drop h4{margin:8px 12px 2px;font:700 12.5px "DM Sans",sans-serif;color:var(--soft)}
+.drop a{display:block;min-height:40px;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--ink)}
+.drop a:hover,.drop a:focus-visible{background:var(--tint)}
+nav .cv{background:var(--acc);color:#fff!important;font-weight:700}
+nav .cv:hover{opacity:.9}
+
+.hero{background:linear-gradient(180deg,var(--acct),var(--bg) 85%);padding-block:clamp(36px,5vw,64px) clamp(40px,5vw,70px);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(42px,5.8vw,66px);letter-spacing:-.01em}
+.hero h1 i{font-weight:500;color:var(--acc)}
+.sub{font:italic 500 clamp(18px,2vw,22px)/1.35 Lora,Georgia,serif;color:var(--soft);margin:10px 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 20px;padding:0}
+.chips li{font-size:13.5px;padding:4px 11px;border:1px solid var(--line);border-radius:4px;background:var(--card)}
+.focus p{font-size:17.5px;color:var(--soft);max-width:60ch}
+.focus b{color:var(--ink);font-weight:700}
+.links{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:18px 0 0;padding:0}
+.links a,.links span{display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:0 15px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500}
+.links a:hover{border-color:var(--acc)}
+.links .main{background:var(--acc);color:#fff;border-color:var(--acc);font-weight:700}
+.links svg{width:16px;height:16px}
+.portrait{position:relative;justify-self:center;width:min(100%,420px);aspect-ratio:1;display:grid;place-items:center}
+.ring{position:absolute;inset:6%;border-radius:50%;border:1px dashed var(--line)}
+.ring.r2{inset:-1%;border-style:solid;border-color:var(--acct)}
+.portrait img{width:66%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 35%;border-radius:50%;border:5px solid var(--card);box-shadow:0 16px 40px rgba(0,0,0,.16);position:relative}
+.badge{position:absolute;display:flex;align-items:center;gap:10px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:9px 13px 9px 9px;box-shadow:0 10px 24px rgba(0,0,0,.09);text-decoration:none;max-width:230px;line-height:1.25}
+.badge i{flex:none;width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:var(--acc);color:#fff;font-style:normal}
+.badge i svg{width:18px;height:18px}
+.badge b{display:block;font-size:13.5px}
+.badge small{display:block;font-size:12px;color:var(--soft)}
+.b1{top:2%;left:-6%}.b2{top:22%;right:-8%}.b3{bottom:16%;left:-8%}.b4{bottom:0;right:-2%}
+
+.metrics{background:var(--card);border-bottom:1px solid var(--line)}
+.metrics .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.m{padding:26px 20px 24px;border-left:1px solid var(--line)}
+.m:first-child{border-left:0;padding-left:0}
+.m b{display:block;font:600 clamp(32px,3.6vw,42px)/1 Lora,Georgia,serif;color:var(--acc)}
+.m span{display:block;font-weight:700;margin-top:8px}
+.m small{display:block;color:var(--soft);font-size:13.5px;line-height:1.45;margin-top:2px}
+
+section.s{padding-block:clamp(44px,6vw,76px)}
+.head{display:flex;align-items:center;gap:16px;margin-bottom:6px}
+.head h2{font-size:clamp(28px,3.3vw,36px);white-space:nowrap}
+.head::after{content:"";flex:1;height:1px;background:var(--line)}
+.rule{height:2px;background:var(--acc);margin-bottom:22px;width:72px}
+.intro{color:var(--soft);max-width:68ch;margin-bottom:24px}
+.alt{background:var(--card);border-block:1px solid var(--line)}
+
+.do{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:6px;padding:20px}
+.alt .card{background:var(--bg)}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{color:var(--soft);font-size:15px}
+.card .ex{font-size:14px;color:var(--ink);margin:10px 0 0;padding-top:10px;border-top:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:10px 0 0;padding:0}
+.tags li{font-size:12.5px;padding:3px 9px;border-radius:4px;background:var(--acct);color:var(--acc);font-weight:500}
+
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{font:500 14.5px "DM Sans",sans-serif;min-height:40px;padding:0 15px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+
+.work{display:grid;gap:18px}
+.case{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(18px,3vw,36px);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:clamp(20px,3vw,30px);scroll-margin-top:84px}
+.alt .case{background:var(--bg)}
+.case[hidden]{display:none}
+.org{font-size:13.5px;font-weight:700;color:var(--acc)}
+.case h3{font-size:clamp(21px,2.2vw,25px);margin:6px 0 8px}
+.when{font-size:14px;color:var(--soft)}
+.nums{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.nums span{font-size:13.5px;font-weight:700;padding:5px 11px;border-radius:999px;background:var(--acct);color:var(--acc)}
+.case ul.pts{margin:0;padding-left:18px}
+.case .pts li{margin-bottom:6px}
+.case .lk{display:flex;flex-wrap:wrap;gap:14px;margin:12px 0 0;font-weight:700;font-size:14.5px}
+.case .lk a{text-decoration:none}
+.case .lk a:hover{text-decoration:underline}
+.case .out{margin:10px 0 0;font-size:14px;color:var(--soft)}
+
+.tl{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px}
+.tl>div{scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:8px;padding:18px}
+.tl .yr{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.tl .yr b{display:inline-grid;place-items:center;min-width:44px;height:28px;padding:0 8px;border-radius:5px;background:var(--acc);color:#fff;font-size:12.5px}
+.tl .yr span{font-size:14px;color:var(--soft);font-weight:500}
+.tl h3{font-size:18px;margin-bottom:4px}
+.tl p{margin:0;font-size:14.5px;color:var(--soft)}
+.tlnav{display:flex;gap:8px;margin-left:auto}
+.tlnav button{width:44px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.pubs li[hidden]{display:none}
+.pubs .y{font:600 20px Lora,Georgia,serif;color:var(--acc)}
+.pubs .t{font-weight:700;display:block;line-height:1.4}
+.pubs .t a{color:var(--ink);text-decoration-color:var(--acc);text-underline-offset:3px}
+.pubs .t a:hover{color:var(--acc)}
+.pubs .a{display:block;font-size:14.5px;color:var(--soft)}
+.pubs .a b{color:var(--ink)}
+.pubs .v{display:inline-block;font-size:13px;margin-top:6px;padding:2px 9px;border-radius:4px;background:var(--acct);color:var(--acc);font-weight:500}
+
+.about{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,52px);align-items:start}
+.stop{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.stop .y{font-weight:700;font-size:14px;padding-top:2px;color:var(--acc)}
+.stop h3{font-size:18px;margin-bottom:4px}
+.stop p{color:var(--soft);margin:0;font-size:15px}
+.stop.next h3{font-style:italic;color:var(--acc)}
+.bio{background:var(--acct);border:1px solid var(--line);border-radius:10px;padding:22px}
+.bio h3{font-size:20px;margin-bottom:10px}
+.bio p{font-size:15px;color:var(--soft)}
+.bio button{font:700 14px "DM Sans",sans-serif;min-height:40px;padding:0 16px;border-radius:999px;border:0;background:var(--acc);color:#fff;cursor:pointer}
+.traits{display:grid;gap:12px;margin-top:16px}
+.traits .card h3{font-size:17px}
+.fun{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:10px}
+.fun div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px}
+.fun svg{width:36px;height:36px;display:block;margin-bottom:8px;color:var(--acc)}
+.fun h3{font-size:17px;margin-bottom:2px}
+.fun p{margin:0;color:var(--soft);font-size:14.5px}
+h3.mini{font-size:22px;margin:34px 0 4px}
+
+.contact{background:var(--acct);border-top:1px solid var(--line)}
+.contact h2{font-size:clamp(28px,3.3vw,36px);margin-bottom:10px}
+.contact p{max-width:60ch;color:var(--soft)}
+footer{color:var(--soft);font-size:14px;padding-block:18px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.draft{background:var(--tint);color:var(--ink);font-size:14px;text-align:center;padding:7px 16px}
+
+@media(max-width:960px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr)}
+ .portrait{width:min(100%,380px)}
+ .do{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .metrics .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .m:nth-child(3){border-left:0;padding-left:0}
+ .m:nth-child(n+3){border-top:1px solid var(--line)}
+ .about{grid-template-columns:minmax(0,1fr)}
+ .fun{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .case{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ .brand span{display:none}
+ nav ul{width:100%;justify-content:space-between}
+ nav li>a,.menu summary{padding:0 8px;font-size:14px}
+ .do,.edu,.fun{grid-template-columns:minmax(0,1fr)}
+ .badge{max-width:180px;padding:7px 10px 7px 7px}
+ .badge i{width:28px;height:28px}
+ .b1{left:-2%}.b2{right:-2%}.b3{left:-2%}.b4{right:0}
+ .pubs li,.stop{grid-template-columns:minmax(0,1fr);gap:4px}
+ .head h2{white-space:normal}
+}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap"><nav aria-label="Main">
-<a class="me" href="#main" aria-label="Puja Agarwal, top of page">Puja<span>&nbsp;Agarwal</span></a>
-<div><a href="#work">Work</a><a href="#papers">Papers</a><a href="#cv">CV</a><a href="#contact">Contact</a></div>
-</nav></header>
+
+<nav aria-label="Main">
+ <div class="wrap">
+  <a class="brand" href="#main"><b>Puja Agarwal</b><span>UX research · Oregon State University</span></a>
+  <ul>
+   <li><a href="#what">What I do</a></li>
+   <li class="menu"><details id="pmenu"><summary>Portfolio</summary><div class="drop" id="drop"></div></details></li>
+   <li><a href="#experience">Experience</a></li>
+   <li><a href="#papers">Publications</a></li>
+   <li><a href="#about">About me</a></li>
+   <li><a class="cv" href="Puja_Agarwal_CV.pdf" target="_blank" rel="noopener">CV</a></li>
+  </ul>
+ </div>
+</nav>
 
 <main id="main">
-<div class="wrap">
-<div class="hero">
-<div>
-<h1>Puja <em>Agarwal</em></h1>
-<p class="role">Mixed-methods UX researcher</p>
-<p class="lede">I study how <b>people of different genders and socioeconomic backgrounds</b> experience software, and help teams make it work for all of them. I also build the <b>data systems and dashboards</b> behind the decisions, currently as Transdisciplinary Research Coordinator at Oregon State University.</p>
-<div class="btns"><a class="btn main" href="#work">See my work</a><a class="btn" href="#cv">Read my CV</a><a class="btn" href="https://www.linkedin.com/in/agarwalpuja18/" rel="noopener">LinkedIn</a></div>
-</div>
-<svg class="map" viewBox="0 0 600 560" role="img" aria-label="A map of Puja's skills in three connected groups: research data, UX research and software.">
-<g class="d"><path d="M300 285Q190 230 140 165M140 165Q90 110 52 72M140 165Q150 90 168 42M140 165Q70 190 34 222M140 165Q90 250 62 322"/></g>
-<g class="u"><path d="M300 285Q400 230 462 160M462 160Q440 90 400 40M462 160Q500 100 530 66M462 160Q500 230 506 290M462 160Q390 90 296 118"/></g>
-<g class="d"><path d="M140 165Q210 110 296 118"/></g>
-<g class="s"><path d="M300 285Q330 380 322 462M322 462Q220 470 160 512M322 462Q400 500 452 520M322 462Q420 440 478 402M322 462Q180 440 62 322"/></g>
-<g class="hub d"><circle cx="140" cy="165" r="54"/><text x="140" y="161">Research</text><text x="140" y="182">data</text></g>
-<g class="hub u"><circle cx="462" cy="160" r="54"/><text x="462" y="156">UX</text><text x="462" y="177">research</text></g>
-<g class="hub s"><circle cx="322" cy="462" r="50"/><text x="322" y="468">Software</text></g>
-<g class="leaf d"><circle cx="52" cy="72" r="9"/><text x="52" y="54" text-anchor="middle">SQL</text>
-<circle cx="168" cy="42" r="9"/><text x="168" y="24" text-anchor="middle">Power BI</text>
-<circle cx="34" cy="222" r="9"/><text x="34" y="250" text-anchor="middle">R</text>
-<circle cx="62" cy="322" r="9"/><text x="62" y="350" text-anchor="middle">Python</text></g>
-<g class="leaf u"><circle cx="296" cy="118" r="9"/><text x="296" y="100" text-anchor="middle">Qualtrics</text>
-<g class="opt"><circle cx="400" cy="40" r="9"/><text x="400" y="22" text-anchor="middle">Interviews</text></g>
-<circle cx="530" cy="66" r="9"/><text x="530" y="48" text-anchor="middle">Surveys</text>
-<circle cx="506" cy="290" r="9"/><text x="506" y="318" text-anchor="middle">Usability tests</text></g>
-<g class="leaf s"><circle cx="160" cy="512" r="9"/><text x="160" y="540" text-anchor="middle">Java</text>
-<circle cx="452" cy="520" r="9"/><text x="452" y="548" text-anchor="middle">JavaScript</text>
-<circle cx="478" cy="402" r="9"/><text x="494" y="408">CI/CD</text></g>
-<circle cx="300" cy="285" r="84" fill="var(--berry)"/><circle cx="300" cy="285" r="75" fill="none" stroke="var(--card)" stroke-width="2"/>
-<text x="300" y="309" text-anchor="middle" style="font:400 70px var(--serif);fill:var(--card)">PA</text>
-</svg>
-</div>
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Puja <i>Agarwal</i></h1>
+   <p class="sub">Mixed-methods UX researcher who turns evidence into product decisions</p>
+   <ul class="chips"><li>Inclusive design</li><li>UX research</li><li>Product evaluation</li><li>Research data</li><li>AI evaluation</li></ul>
+   <div class="focus">
+    <p>I study how people of different <b>genders and socioeconomic backgrounds</b> experience software, and turn what I find into <b>product decisions</b>: what to build, fix or drop.</p>
+    <p>I started as a <b>software developer</b>, so I also build the <b>data pipelines, dashboards and AI agents</b> that put evidence in front of the people who decide.</p>
+   </div>
+   <ul class="links">
+    <li><a class="main" href="mailto:agarwalpuja018@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>agarwalpuja018@gmail.com</a></li>
+    <li><a href="Puja_Agarwal_CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg>CV</a></li>
+    <li><a href="https://www.linkedin.com/in/agarwalpuja18/" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="https://scholar.google.com/citations?user=VDFPt3QAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+    <li><a href="https://www.researchgate.net/profile/Puja-Agarwal-10" target="_blank" rel="noopener">ResearchGate</a></li>
+   </ul>
+  </div>
+  <div class="portrait">
+   <div class="ring r2"></div><div class="ring"></div>
+   <img src="puja2.jpg" alt="Puja Agarwal, smiling, in black-framed glasses" width="800" height="800">
+   <a class="badge b1" href="#ai-evaluation"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h11a3 3 0 0 1 3 3v11H7a3 3 0 0 1-3-3z"/><path d="M8 9h6M8 13h6"/></svg></i><span><b>NCURA Magazine author</b><small>December 2026</small></span></a>
+   <a class="badge b2" href="#research-impact"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></i><span><b>Summit speaker</b><small>Research Analytics Summit 2026</small></span></a>
+   <a class="badge b3" href="#digital-identity"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M9 13l-2 8 5-3 5 3-2-8"/></svg></i><span><b>Inclusive Research Fellow</b><small>MOSIP · 2022 to 2023</small></span></a>
+   <a class="badge b4" href="#papers"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 3h10v18l-5-3-5 3z"/></svg></i><span><b>6 co-authored papers</b><small>ICSE SEIP · EMSE · ACM TiiS</small></span></a>
+  </div>
+ </div>
+</header>
 
-<div class="nums">
-<div><b>6</b><span>co-authored papers, two of them as first author</span></div>
-<div><b>400+</b><span>people surveyed on how they approach problem solving</span></div>
-<div><b>230+</b><span>funded awards in the research data I manage and report on</span></div>
-<div><b>250+</b><span>use cases written to test banking software</span></div>
-</div>
+<div class="metrics"><div class="wrap" id="metrics"></div></div>
 
-<section id="work">
-<div class="head"><h2>Selected work</h2>
-<div class="filters" role="group" aria-label="Filter work"><button id="f-all" data-f="" aria-pressed="true">All</button><button id="f-u" data-f="u" aria-pressed="false">UX research</button><button id="f-d" data-f="d" aria-pressed="false">Research data</button><button id="f-p" data-f="p" aria-pressed="false">Programs</button><button id="f-s" data-f="s" aria-pressed="false">Software</button></div></div>
-<div class="work">
-<article class="u"><span class="tag">UX research</span><h3>Gender-inclusive design for digital identity</h3>
-<p>At MOSIP I led research into whether digital identity systems work for people of all genders in Global South countries, including a GenderMag evaluation of its Inji resident app.</p>
-<p class="res">Found gender-inclusivity bugs in 55% of the questions evaluated</p><a class="read" href="https://web.engr.oregonstate.edu/~burnett/Reprints/mosipCaseStudy-2023.pdf" rel="noopener">Read the case study</a><small>Cognitive walkthroughs, ethnography, rapid prototype testing</small></article>
-<article class="u"><span class="tag">UX research</span><h3>A learning platform that works for more students</h3>
-<p>For my master’s thesis I led seven academic researchers and a UX designer through a four-phase, 16-month case study. We used the SocioEconomicMag method to make a learning platform work for college students from low socioeconomic backgrounds.</p>
-<p class="res">Found bugs in 76% of features evaluated, and the redesign removed 45 to 54% of them</p><a class="read" href="https://arxiv.org/abs/2304.04873" rel="noopener">Read the paper</a><small>Cognitive walkthroughs, personas, semi-structured interviews, qualitative coding, think-aloud study</small></article>
-<article class="d"><span class="tag">Research data</span><h3>A data foundation for university research programs</h3>
-<p>Leadership wanted to know how funded programs were doing year over year. I ran stakeholder research to define the measures, then built the data tables, collection tools and automated cleaning behind them.</p>
-<p class="res">Power BI dashboards and annual reports that inform funding decisions</p><small>R, Python, SQL, Power BI, Banner, CORE, Workday</small></article>
-<article class="d"><span class="tag">Research data</span><h3>Mapping who collaborates across colleges</h3>
-<p>I used social network analysis to show how researchers connect through publications, shared investigator roles and grants, and to measure how broad and deep those partnerships are.</p>
-<p class="res">Network graphs of interdisciplinary research across the university</p><small>Social network analysis, data visualization</small></article>
-<article class="p wide"><span class="tag">Research programs</span><h3>Helping faculty lead transdisciplinary research</h3>
-<p>I manage the Office for Research Advancement’s work to support faculty in collaborative, solutions-oriented research, from program development and implementation to communications. That includes the TERA Academy, a leadership program for 20 faculty fellows a year, and Oregon State’s transdisciplinary seed funding.</p>
-<p class="res">Seed funding of up to $100,000 per award in the 2025 round</p>
-<div class="links"><a class="read" href="https://research.oregonstate.edu/ora/about/research-advancement-academy" rel="noopener">About the TERA Academy</a><a class="read" href="https://events.oregonstate.edu/event/transdisciplinary-research-seed-funds-available-to-osu-faculty-teams" rel="noopener">About the 2025 seed funds</a></div><small>Program development, faculty support, communications</small></article>
-<article class="s"><span class="tag">Software</span><h3>Application portals for awards and fellowships</h3>
-<p>I designed and launched web portals where researchers apply for research awards and faculty fellowships, along with the program websites, forms and document libraries around them.</p>
-<p class="res">Sites built to WCAG accessibility standards</p><small>Web design, accessibility, forms and workflow</small></article>
-<article class="s"><span class="tag">Software</span><h3>Retail banking and payments applications</h3>
-<p>At Cognizant I developed enterprise applications, designed interface components, led usability testing and managed the release pipelines.</p>
-<p class="res">Deployment time cut by 45% and post-release defects by 50%</p><small>UI components, CI/CD, Agile delivery</small></article>
-</div>
+<section class="s" id="what">
+ <div class="wrap">
+  <div class="head"><h2>What I do</h2></div><div class="rule"></div>
+  <p class="intro">I've worked across the whole path from a user's problem to a shipped decision, and that's the path I want to keep working across.</p>
+  <div class="do" id="do"></div>
+ </div>
 </section>
 
-<section id="papers">
-<div class="head"><h2>Papers and talks</h2><a class="btn" href="https://scholar.google.com/citations?user=VDFPt3QAAAAJ&amp;hl=en" rel="noopener">Google Scholar</a></div>
-<ul class="papers">
-<li><span class="yr">2026</span><div><h3><a href="https://arxiv.org/abs/2404.13217" rel="noopener">Inclusive design of AI’s Explanations: Just for Those Previously Left Out?</a></h3><p>M. M. Hamid, F. Moussaoui, J. Noa Guevara, A. Anderson, <b>P. Agarwal</b>, J. Dodge, M. Burnett</p><p class="venue">ACM Transactions on Interactive Intelligent Systems</p></div></li>
-<li><span class="yr">2026</span><div><h3><a href="https://www.researchgate.net/publication/413582838_Evaluation_Of_Research_Impact_For_Early_Career_Research_Professionals" rel="noopener">Evaluation of Research Impact for Early Career Research Professionals</a></h3><p><b>P. Agarwal</b></p><p class="venue">Presentation</p></div></li>
-<li><span class="yr">2025</span><div><h3><a href="https://link.springer.com/article/10.1007/s10664-025-10683-5" rel="noopener">Measuring SES-related traits relating to technology usage: Two validated surveys</a></h3><p>C. Chikezie, P. Chanpaisaeng, <b>P. Agarwal</b>, S. Afroz, B. Madhwani, R. Choudhuri, A. Anderson, P. Velhal, P. Morreale, C. Bogart, A. Sarma, M. Burnett</p><p class="venue">Empirical Software Engineering, volume 30, article 159</p></div></li>
-<li><span class="yr">2025</span><div><h3><a href="https://www.mosip.io/program_partner/ICSE_SEIP_2025__MOSIP_GenderMag_Adoption.pdf" rel="noopener">Systematizing Inclusive Design in MOSIP: An Experience Report</a></h3><p>S. Chattopadhyay, A. Chatterjee, <b>P. Agarwal</b>, B. Trinkenreich, S. Kumar, R. R. Rai, R. Chugani, P. Kumari, M. Burnett, A. Sarma</p><p class="venue">ICSE 2025, Software Engineering in Practice</p></div></li>
-<li><span class="yr">2023</span><div><h3><a href="https://web.engr.oregonstate.edu/~burnett/Reprints/mosipCaseStudy-2023.pdf" rel="noopener">Designing for Inclusive National Digital ID Platform: A MOSIP Case Study</a></h3><p><b>P. Agarwal</b>, J. Kim, E. Li, M. Burnett, A. Sarma</p><p class="venue">Trustworthy Digital Identity International Conference</p></div></li>
-<li><span class="yr">2023</span><div><h3><a href="https://arxiv.org/abs/2304.04873" rel="noopener">SocioEconomicMag Meets a Platform for SES-Diverse College Students: A Case Study</a></h3><p><b>P. Agarwal</b>, D. Prem, C. Bogart, A. Fallatah, A. A. Castro-Guzman, P. Chanpaisaeng, S. Doehring, M. Burnett, A. Sarma</p><p class="venue">arXiv preprint, and the subject of my master’s thesis</p></div></li>
-<li><span class="yr">2016</span><div><h3><a href="http://wjert.org/home/article_abstract/112" rel="noopener">Ear Based Biometric Authentication System</a></h3><p>R. Chowdhury, D. Ghosh, <b>P. Agarwal</b>, S. K. Bandyopadhyay</p><p class="venue">World Journal of Engineering Research and Technology</p></div></li>
-</ul>
+<section class="s alt" id="work">
+ <div class="wrap">
+  <div class="head"><h2>Portfolio</h2></div><div class="rule"></div>
+  <p class="intro">Case studies from my research, data and engineering work, each with what I did and what changed.</p>
+  <div class="filters" id="wf" role="group" aria-label="Filter case studies"></div>
+  <div class="work" id="cases"></div>
+ </div>
 </section>
 
-<section id="cv">
-<div class="head"><h2>Curriculum vitae</h2></div>
-<div class="job"><div class="when">Nov 2023 to present</div><div><h3>Transdisciplinary Research Coordinator</h3><span class="org">Oregon State University</span><ul>
-<li>Manage the Office for Research Advancement’s support for transdisciplinary research, including the TERA Academy and Transdisciplinary Seed Funding programs.</li>
-<li>Manage end-to-end research data reporting for 230+ funded awards, integrating proposal, award and expenditure data from Banner, CORE and Workday with consistent definitions.</li>
-<li>Designed the data infrastructure for institutional research programs from scratch, including KPIs, data tables and collection instruments that support year-over-year analysis.</li>
-<li>Conducted social network analysis to map and quantify cross-college research collaboration.</li>
-<li>Developed Power BI dashboards tracking research expenditure and program ROI, and authored annual executive reports for senior leadership.</li>
-<li>Automated data cleaning, normalization and pipelines using R, Python, SQL and AI tools.</li>
-<li>Launched web-based application portals for research award and faculty fellowship programs, and maintain program websites to WCAG standards.</li></ul></div></div>
-<div class="job"><div class="when">Sep 2022 to Aug 2023</div><div><h3>UX Research Intern</h3><span class="org">MOSIP</span><ul>
-<li>Designed and led a mixed-methods user study to validate gender-inclusive design decisions for digital identity systems across Global South countries.</li>
-<li>Worked with 15+ UX designers, product owners, product managers and engineers to align research questions with business goals and the product roadmap.</li>
-<li>Ran iterative usability and rapid prototype testing with cognitive walkthroughs and ethnography, uncovering gender-inclusivity bugs in 55% of the questions evaluated.</li></ul></div></div>
-<div class="job"><div class="when">Feb 2021 to Aug 2022</div><div><h3>UX Research Assistant</h3><span class="org">Oregon State University</span><ul>
-<li>Designed a multi-phase case study to improve an educational platform for college students from low socioeconomic backgrounds, with a redesign that removed 45 to 54% of the inclusivity bugs found.</li>
-<li>Conducted co-creation workshops, journey mapping, interviews and thematic analysis, uncovering inclusivity bugs in 76% of the features evaluated.</li>
-<li>Designed surveys and ran statistical analysis (t-tests, ANOVA) on data from 400+ users to understand cognitive problem-solving styles.</li></ul></div></div>
-<div class="job"><div class="when">Dec 2017 to Dec 2020</div><div><h3>Software Developer</h3><span class="org">Cognizant Technology Solutions</span><ul>
-<li>Designed and developed enterprise applications for retail banking and payments.</li>
-<li>Designed UI components and led usability testing with 250+ use cases, reducing key usability issues by 85%.</li>
-<li>Managed CI/CD pipelines, cutting deployment time by 45% and post-release defects by 50%.</li>
-<li>Worked with business, product and compliance stakeholders to shorten requirement-to-delivery cycles by 25%.</li></ul></div></div>
-<div class="two">
-<div class="panel"><h3>Education</h3><p><b>M.S. Computer Science</b>, Human Computer Interaction<br><span>Oregon State University, August 2023</span></p><p><b>B.Tech Computer Science and Engineering</b><br><span>St. Thomas’ College of Engineering &amp; Technology, Maulana Abul Kalam Azad University of Technology, July 2017</span></p></div>
-<div class="panel"><h3>Honors and certifications</h3><ul class="hon"><li><b>MOSIP Inclusive Research Graduate Fellowship</b> <span>2022 to 2023</span></li><li><b>CS Research Mentorship Program (CSRMP) Scholar</b> <span>2023</span></li><li><b>CRA-WP Grad Cohort Scholar</b> <span>2022</span></li><li><b>Grace Hopper Celebration Scholar</b> <span>2022</span></li><li>Certified System Architect (CSA)</li><li>Social and Behavioral Responsible Conduct of Research</li></ul></div>
-</div>
-<div class="panel skills"><h3>Skills</h3><div class="three"><p><b>Analysis and research</b><br><span>Inclusive design methods (GenderMag, SocioEconomicMag), usability testing, semi-structured interviews, cognitive walkthroughs, heuristic evaluation, field studies, affinity diagramming, personas, survey design, statistical analysis, A/B testing, thematic analysis, social network analysis, longitudinal program evaluation, KPI design, HERD Survey, regulatory compliance oversight</span></p><p><b>Data and code</b><br><span>R, RStudio, Python, SQL, Power BI, Tableau, Qualtrics, Java, JavaScript, HTML, CSS</span></p><p><b>Research administration systems</b><br><span>Banner, CORE, Workday, Cayuse, Huron Suites, InfoReady, Academic Analytics</span></p></div></div>
+<section class="s" id="experience">
+ <div class="wrap">
+  <div class="head"><h2>Experience</h2><div class="tlnav"><button id="tlp" aria-label="Scroll experience back">‹</button><button id="tln" aria-label="Scroll experience forward">›</button></div></div><div class="rule"></div>
+  <div class="tl" id="tl"></div>
+  <h3 class="mini">Education</h3>
+  <div class="edu">
+   <div class="card"><h3>M.S. Computer Science, Human-Computer Interaction</h3><p>Oregon State University · Jan 2021 to Sep 2023</p><p class="ex">Thesis: software bugs that disadvantage students from low socioeconomic backgrounds</p></div>
+   <div class="card"><h3>B.Tech Computer Science and Engineering</h3><p>St. Thomas' College of Engineering &amp; Technology, Maulana Abul Kalam Azad University of Technology · 2017</p><p class="ex">Thesis: brain tumor detection from MRI images, using image processing in MATLAB</p></div>
+  </div>
+  <h3 class="mini">Honors and certifications</h3>
+  <ul class="tags" style="margin-top:12px" id="honors"></ul>
+ </div>
 </section>
-</div>
 
-<div class="contact" id="contact"><div class="wrap">
-<h2>Get in touch</h2>
-<p>I'm based in Oregon and happy to talk about UX research, inclusive design or research data. LinkedIn is the best way to reach me.</p>
-<div class="btns"><a class="btn" href="https://www.linkedin.com/in/agarwalpuja18/" rel="noopener">Message me on LinkedIn</a><a class="btn" href="https://research.oregonstate.edu/directory/puja-agarwal" rel="noopener">Oregon State profile</a><a class="btn" href="https://scholar.google.com/citations?user=VDFPt3QAAAAJ&amp;hl=en" rel="noopener">Google Scholar</a><a class="btn" href="https://www.researchgate.net/profile/Puja-Agarwal-10" rel="noopener">ResearchGate</a></div>
-<footer>© 2026 Puja Agarwal</footer>
-</div></div>
+<section class="s alt" id="papers">
+ <div class="wrap">
+  <div class="head"><h2>Publications and talks</h2></div><div class="rule"></div>
+  <p class="intro">Six co-authored papers, two as first author, plus a magazine article and a talk. The full list is on my <a href="https://scholar.google.com/citations?user=VDFPt3QAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile</a>.</p>
+  <div class="filters" id="pf" role="group" aria-label="Filter publications"></div>
+  <ul class="pubs" id="pubs"></ul>
+ </div>
+</section>
+
+<section class="s" id="about">
+ <div class="wrap">
+  <div class="head"><h2>About me</h2></div><div class="rule"></div>
+  <div class="about">
+   <div>
+    <h3 style="font-size:24px;margin-bottom:6px">How I got here</h3>
+    <div id="path"></div>
+   </div>
+   <div>
+    <div class="bio" id="bio">
+     <h3>Short bio</h3>
+     <p id="biotext">Puja Agarwal is a mixed-methods UX researcher who turns evidence into product decisions. She studies how people of different genders and socioeconomic backgrounds experience software, and her inclusive design research at MOSIP led the team to update the design of its national digital ID software. A former software developer at Cognizant, she holds an M.S. in Computer Science (Human-Computer Interaction) from Oregon State University, where she is now Transdisciplinary Research Coordinator, building the data pipelines, dashboards and AI agents that leadership uses for funding decisions. She has co-authored six papers and writes on evaluating AI in research administration.</p>
+     <button id="copybio" type="button">Copy bio</button>
+    </div>
+    <h3 style="font-size:22px;margin:26px 0 0">What I'm like to work with</h3>
+    <div class="traits" id="traits"></div>
+   </div>
+  </div>
+  <h3 class="mini">When I'm not working</h3>
+  <p class="intro" style="margin-bottom:8px">Ask me about any of these. I'm always happy to talk coffee, wine, cheese and all things Pacific Northwest.</p>
+  <div class="fun">
+   <div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="27" cy="8" r="4"/><path d="M26 13l-3 13 7 6 2 12"/><path d="M23 26l-8 7-6 1"/><path d="M25 16l10-4 6-6"/><path d="M24 17l-9 2-5-4"/></svg><h3>Latin dance</h3><p>I'm a trained Latin American dancer.</p></div>
+   <div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 22h32v6a12 12 0 0 1-12 12h-8A12 12 0 0 1 8 28z"/><path d="M4 22h4M40 22h4"/><path d="M18 16c0-3 3-3 3-6M26 16c0-3 3-3 3-6"/></svg><h3>Cooking</h3><p>It's my therapy.</p></div>
+   <div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 40l14-22 8 12 5-7 13 17z"/><path d="M14 24l4 3 3-3"/><circle cx="36" cy="10" r="4"/></svg><h3>Hiking</h3><p>The best way to see the Pacific Northwest.</p></div>
+   <div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 18h24v10a10 10 0 0 1-10 10h-4A10 10 0 0 1 8 28z"/><path d="M32 21h3a5 5 0 0 1 0 10h-3"/><path d="M14 12c0-2 2-2 2-4M22 12c0-2 2-2 2-4"/><path d="M6 42h30"/></svg><h3>Coffee, wine and cheese</h3><p>Recommendations always welcome.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="s contact" id="contact">
+ <div class="wrap">
+  <h2>Get in touch</h2>
+  <p>I'm open to UX research and product research roles in Oregon, Michigan or anywhere in the US, and always happy to talk about inclusive design, research data or evaluating AI. Email is the best way to reach me.</p>
+  <ul class="links">
+   <li><a class="main" href="mailto:agarwalpuja018@gmail.com">agarwalpuja018@gmail.com</a></li>
+   <li><a href="Puja_Agarwal_CV.pdf" target="_blank" rel="noopener">Download my CV</a></li>
+   <li><a href="https://www.linkedin.com/in/agarwalpuja18/" target="_blank" rel="noopener">LinkedIn</a></li>
+   <li><a href="https://scholar.google.com/citations?user=VDFPt3QAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+   <li><a href="https://www.researchgate.net/profile/Puja-Agarwal-10" target="_blank" rel="noopener">ResearchGate</a></li>
+   <li><a href="https://research.oregonstate.edu/directory/puja-agarwal" target="_blank" rel="noopener">Oregon State profile</a></li>
+  </ul>
+ </div>
+</section>
 </main>
+
+<footer><div class="wrap"><span>© 2026 Puja Agarwal · Oregon</span><span>UX research · Inclusive design · Research data</span></div></footer>
+
 <script>
 {
-const buttons=[...document.querySelectorAll('.filters button')],cards=document.querySelectorAll('.work article');
-for(const b of buttons)b.addEventListener('click',()=>{
-  for(const x of buttons)x.setAttribute('aria-pressed',x===b);
-  for(const c of cards)c.hidden=!!b.dataset.f&&!c.classList.contains(b.dataset.f);
-});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+const metrics=[
+ ['6','Co-authored papers','Two as first author · ICSE SEIP, EMSE, ACM TiiS'],
+ ['400+','People surveyed','With the two SES questionnaires I drafted'],
+ ['~60%','Time saved','By the data pipeline I built for leadership'],
+ ['$1M+','In funding programs','4 programs over 4 fiscal years, 400+ faculty']
+];
+$('metrics').innerHTML=metrics.map(([n,l,s])=>`<div class="m"><b>${esc(n)}</b><span>${esc(l)}</span><small>${esc(s)}</small></div>`).join('');
+
+const doing=[
+ ['Find where it fails','Interviews, field studies, cognitive walkthroughs and surveys, with inclusive design methods like GenderMag and SocioEconomicMag.',['GenderMag','SocioEconomicMag','Interviews','Surveys'],'Found inclusivity bugs in 76% of a learning platform\u2019s features'],
+ ['Weigh the evidence','Qualitative coding, thematic analysis and statistics in R, so a finding holds up when it reaches the people who decide.',['Thematic analysis','Statistics in R','Survey validation'],'Analyzed responses from 400+ people'],
+ ['Decide what changes','I turn findings into requirements and work with designers, engineers and leaders on what to build, fix or drop.',['Requirements','Roadmaps','Stakeholders'],'MOSIP updated its design based on my findings'],
+ ['Check it\u2019s ready','Usability and prototype testing before release, and the pipelines and dashboards that show whether a change worked.',['Usability testing','Power BI','AI evaluation'],'Post-release defects down 50% at Cognizant']
+];
+$('do').innerHTML=doing.map(([h,p,t,e])=>`<div class="card"><h3>${esc(h)}</h3><p>${esc(p)}</p><ul class="tags">${t.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="ex">${esc(e)}</p></div>`).join('');
+
+/* Portfolio: bullet text is written here and may hold <b> */
+const LINKS={"learning-platform": [["Read the paper", "https://arxiv.org/abs/2304.04873"]], "digital-identity": [["Read the case study", "https://web.engr.oregonstate.edu/~burnett/Reprints/mosipCaseStudy-2023.pdf"], ["ICSE SEIP 2025 report", "https://www.mosip.io/program_partner/ICSE_SEIP_2025__MOSIP_GenderMag_Adoption.pdf"]], "ses-surveys": [["Read the paper", "https://link.springer.com/article/10.1007/s10664-025-10683-5"]], "faculty-programs": [["About the TERA Academy", "https://research.oregonstate.edu/ora/about/research-advancement-academy"], ["About the 2025 seed funds", "https://events.oregonstate.edu/event/transdisciplinary-research-seed-funds-available-to-osu-faculty-teams"]], "research-impact": [["See the talk", "https://www.researchgate.net/publication/413582838_Evaluation_Of_Research_Impact_For_Early_Career_Research_Professionals"]]};
+const cats={ux:'UX research',data:'Data and AI',prog:'Programs',write:'Writing and talks',eng:'Engineering'};
+const work=[
+ {id:'learning-platform',c:'ux',org:'Oregon State University \u00b7 Master\u2019s thesis',t:'A learning platform that works for students of every income level',w:'Feb 2021 to Aug 2022',n:['16-month study','8-person team','Bugs in 76% of features','45\u201354% removed'],
+  p:['Led <b>seven academic researchers and a UX designer</b> through a four-phase case study of a learning platform for college students, using SocioEconomicMag.','Showed that students from low socioeconomic backgrounds hit <b>inclusivity bugs in 76% of the features</b> evaluated, because the design assumed the problem-solving styles of higher-SES students.','Ran walkthroughs, interviews, qualitative coding and a think-aloud study; the <b>redesign removed 45 to 54% of the bugs</b>.'],o:'Published as an arXiv preprint, 2023'},
+ {id:'digital-identity',c:'ux',org:'MOSIP \u00b7 UX Research Intern',t:'Gender-inclusive design for national digital ID',w:'Sep 2022 to Aug 2023',n:['GenderMag','15+ person team','Bugs in 55% of questions','Design updated'],
+  p:['Ran usability evaluations with the product and engineering team building <b>digital identity systems for Global South countries</b>, including a GenderMag evaluation of the Inji resident app.','Showed the team that the design <b>served only half of the people it was meant for</b>; inclusivity bugs turned up in 55% of the questions evaluated.','The team <b>updated its UX design</b> based on the findings.'],o:'Published at Trustworthy Digital Identity 2023 and ICSE SEIP 2025'},
+ {id:'ses-surveys',c:'ux',org:'Oregon State University \u00b7 Survey research',t:'Two validated surveys that measure socioeconomic status',w:'During my master\u2019s',n:['2 surveys','400+ respondents','Published 2025'],
+  p:['Drafted the <b>first versions of two questionnaires</b> that measure the socioeconomic traits shaping how people use technology.','Ran <b>pilots and sandboxing sessions</b> to improve them round by round, then analyzed responses from <b>400+ people</b>.'],o:'Validated and published in Empirical Software Engineering, 2025'},
+ {id:'data-pipeline',c:'data',org:'Oregon State University \u00b7 Research office',t:'A data pipeline that answers leadership\u2019s questions faster',w:'2023 to now',n:['About 60% time saved','AI agents','R \u00b7 Python \u00b7 SQL'],
+  p:['Built a <b>data pipeline for leadership\u2019s data needs</b> that cut the time to meet them by <b>about 60%</b>.','Build <b>AI agents that answer leadership\u2019s data requests</b>, so decisions don\u2019t wait on a manual report.']},
+ {id:'data-foundation',c:'data',org:'Oregon State University \u00b7 Research office',t:'A data foundation for funding decisions',w:'2023 to now',n:['230+ funded awards','Power BI','KPIs'],
+  p:['Ran <b>stakeholder research</b> to define the measures for tracking funded programs year over year.','Built the data tables, collection tools and automated cleaning, plus <b>Power BI dashboards</b> of how incentive programs have trended.','Dashboards and annual reports now <b>inform next year\u2019s funding decisions</b> across 230+ funded awards.']},
+ {id:'faculty-programs',c:'prog',org:'Oregon State University \u00b7 Research office',t:'Programs that help faculty lead transdisciplinary research',w:'2023 to now',n:['4 programs','4 fiscal years','400+ faculty','$1M+ in funding'],
+  p:['Lead the <b>internal incentive programs</b> and support faculty development programs, including the TERA Academy for 20 faculty fellows a year.','Work with <b>offices and college leaders</b> across the university so faculty are served well.'],o:'Seed awards of up to $100,000 each in the 2025 round'},
+ {id:'collaboration-map',c:'data',org:'Oregon State University \u00b7 Research office',t:'Mapping who collaborates across colleges',w:'2023 to now',n:['Social network analysis'],
+  p:['Used social network analysis to show how researchers connect through <b>publications, shared investigator roles and grants</b>.','Measured how broad and deep partnerships are, with network graphs of interdisciplinary research across the university.']},
+ {id:'ai-evaluation',c:'write',org:'NCURA Magazine \u00b7 Article',t:'Best practices for evaluating AI in research administration',w:'December 2026',n:['Co-author','4 universities','5 evaluation dimensions'],
+  p:['Co-wrote a guide to <b>checking AI output before offices rely on it</b>, with research data colleagues from three other universities.','Covers <b>data-privacy limits</b>, prompts built on defined use cases, and <b>rubrics that score accuracy, comprehensiveness, consistency and agents\u2019 tool use</b>.','Argues that evaluation is ongoing practice that keeps human experts in the loop.']},
+ {id:'research-impact',c:'write',org:'Research Analytics Summit \u00b7 Talk',t:'A fairer way to evaluate early-career research',w:'2026',n:['Talk','Proposed framework'],
+  p:['Showed how <b>tenure and promotion metrics disadvantage early-career researchers</b>.','Proposed a framework that adds <b>more measures than citations and paper counts</b> for a holistic view of research outputs.']},
+ {id:'portals',c:'eng',org:'Oregon State University \u00b7 Research office',t:'Application portals for awards and fellowships',w:'2023 to now',n:['WCAG accessible'],
+  p:['Designed and launched the <b>portals where researchers apply</b> for research awards and faculty fellowships.','Built the program sites, forms and document libraries around them to <b>WCAG accessibility standards</b>.']},
+ {id:'banking',c:'eng',org:'Cognizant \u00b7 Software Developer',t:'Pega banking and payments applications',w:'Dec 2017 to Dec 2020',n:['250+ use cases tested','85% fewer key issues','45% faster deploys','50% fewer defects'],
+  p:['Developed and upgraded <b>Pega applications</b> for a retail banking and payments client.','Designed UI components and <b>led usability testing across 250+ use cases</b>, cutting key issues by 85%.','Managed CI/CD pipelines: <b>deployment time down 45%</b>, post-release defects down 50%, and requirement-to-delivery cycles 25% shorter.']},
+ {id:'mri',c:'eng',org:'B.Tech thesis \u00b7 Image processing',t:'Detecting brain tumors in MRI images',w:'Until 2017',n:['MATLAB','Image processing','Published 2016'],
+  p:['Used <b>MATLAB image processing</b> to detect brain tumors in MRI images.','Applied image processing to authentication systems, including an <b>ear-based biometric system</b> that became my first paper.']}
+];
+$('cases').innerHTML=work.map(c=>`<article class="case" id="${c.id}" data-c="${c.c}">
+ <div><div class="org">${esc(c.org)}</div><h3>${esc(c.t)}</h3><div class="when">${esc(c.w)} \u00b7 ${esc(cats[c.c])}</div></div>
+ <div><div class="nums">${c.n.map(x=>`<span>${esc(x)}</span>`).join('')}</div><ul class="pts">${c.p.map(x=>`<li>${x}</li>`).join('')}</ul>${c.o?`<p class="out">${esc(c.o)}</p>`:''}${(LINKS[c.id]||[]).length?`<p class="lk">${LINKS[c.id].map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} →</a>`).join('')}</p>`:''}</div>
+</article>`).join('');
+$('drop').innerHTML=Object.entries(cats).map(([k,v])=>`<h4>${esc(v)}</h4>`+work.filter(c=>c.c===k).map(c=>`<a href="#${c.id}">${esc(c.t)}</a>`).join('')).join('');
+
+function filters(box,opts,apply){
+ box.innerHTML=opts.map(([k,v],i)=>`<button type="button" data-k="${k}" aria-pressed="${i===0}">${esc(v)}</button>`).join('');
+ box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));apply(b.dataset.k)});
+}
+filters($('wf'),[['all','All'],...Object.entries(cats)],k=>document.querySelectorAll('.case').forEach(el=>el.hidden=!(k==='all'||el.dataset.c===k)));
+
+const pm=$('pmenu');
+pm.addEventListener('click',e=>{const a=e.target.closest('.drop a');if(!a)return;pm.open=false;document.querySelectorAll('.case').forEach(el=>el.hidden=false);$('wf').querySelectorAll('button').forEach((x,i)=>x.setAttribute('aria-pressed',i===0))});
+document.addEventListener('click',e=>{if(pm.open&&!pm.contains(e.target))pm.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&pm.open){pm.open=false;pm.querySelector('summary').focus()}});
+
+const jobs=[
+ ['OSU','Nov 2023 \u2013','Transdisciplinary Research Coordinator','Oregon State University \u00b7 Office for Research Advancement'],
+ ['MOSIP','2022 \u2013 23','UX Research Intern','MOSIP \u00b7 Inclusive Research Graduate Fellow'],
+ ['OSU','2021 \u2013 22','UX Research Assistant','Oregon State University \u00b7 HCI research'],
+ ['CTS','2017 \u2013 20','Software Developer','Cognizant Technology Solutions \u00b7 Pega banking applications']
+];
+$('tl').innerHTML=jobs.map(([a,y,t,o])=>`<div><div class="yr"><b>${esc(a)}</b><span>${esc(y)}</span></div><h3>${esc(t)}</h3><p>${esc(o)}</p></div>`).join('');
+const tl=$('tl');
+$('tlp').addEventListener('click',()=>tl.scrollBy({left:-260,behavior:'smooth'}));
+$('tln').addEventListener('click',()=>tl.scrollBy({left:260,behavior:'smooth'}));
+
+$('honors').innerHTML=['MOSIP Inclusive Research Graduate Fellowship, 2022 to 2023','CS Research Mentorship Program Scholar, 2023','CRA-WP Grad Cohort Scholar, 2022','Grace Hopper Celebration Scholar, 2022','Pega PRPC Certified System Architect','Social and Behavioral Responsible Conduct of Research'].map(x=>`<li>${esc(x)}</li>`).join('');
+
+const me='P. Agarwal';
+const PL={"Inclusive design of AI": "https://arxiv.org/abs/2404.13217", "Evaluation of Research Impact": "https://www.researchgate.net/publication/413582838_Evaluation_Of_Research_Impact_For_Early_Career_Research_Professionals", "Measuring SES-related": "https://link.springer.com/article/10.1007/s10664-025-10683-5", "Systematizing Inclusive Design": "https://www.mosip.io/program_partner/ICSE_SEIP_2025__MOSIP_GenderMag_Adoption.pdf", "Designing for Inclusive National": "https://web.engr.oregonstate.edu/~burnett/Reprints/mosipCaseStudy-2023.pdf", "SocioEconomicMag Meets": "https://arxiv.org/abs/2304.04873", "Ear Based Biometric": "http://wjert.org/home/article_abstract/112"};
+const purl=t=>{for(const k in PL)if(t.startsWith(k))return PL[k];return ''};
+const pubs=[
+ [2026,'Best Practices for Evaluating AI in Research Administration','N. Layman, S. Woo, P. Agarwal, A. Cavale','NCURA Magazine, December 2026, pages 62 to 64','mag'],
+ [2026,'Inclusive design of AI\u2019s Explanations: Just for Those Previously Left Out?','M. M. Hamid, F. Moussaoui, J. Noa Guevara, A. Anderson, P. Agarwal, J. Dodge, M. Burnett','ACM Transactions on Interactive Intelligent Systems','jour'],
+ [2026,'Evaluation of Research Impact for Early Career Research Professionals','P. Agarwal','Talk at the Research Analytics Summit 2026','mag'],
+ [2025,'Measuring SES-related traits relating to technology usage: Two validated surveys','C. Chikezie, P. Chanpaisaeng, P. Agarwal, S. Afroz, B. Madhwani, R. Choudhuri, A. Anderson, P. Velhal, P. Morreale, C. Bogart, A. Sarma, M. Burnett','Empirical Software Engineering, vol. 30, article 159','jour'],
+ [2025,'Systematizing Inclusive Design in MOSIP: An Experience Report','S. Chattopadhyay, A. Chatterjee, P. Agarwal, B. Trinkenreich, S. Kumar, R. R. Rai, R. Chugani, P. Kumari, M. Burnett, A. Sarma','ICSE 2025, Software Engineering in Practice','conf'],
+ [2023,'Designing for Inclusive National Digital ID Platform: A MOSIP Case Study','P. Agarwal, J. Kim, E. Li, M. Burnett, A. Sarma','Trustworthy Digital Identity International Conference','conf'],
+ [2023,'SocioEconomicMag Meets a Platform for SES-Diverse College Students: A Case Study','P. Agarwal, D. Prem, C. Bogart, A. Fallatah, A. A. Castro-Guzman, P. Chanpaisaeng, S. Doehring, M. Burnett, A. Sarma','arXiv preprint, the basis of my master\u2019s thesis','pre'],
+ [2016,'Ear Based Biometric Authentication System','R. Chowdhury, D. Ghosh, P. Agarwal, S. K. Bandyopadhyay','World Journal of Engineering Research and Technology','jour']
+];
+$('pubs').innerHTML=pubs.map(([y,t,a,v,k])=>`<li data-k="${k}"><span class="y">${y}</span><div><span class="t">${purl(t)?`<a href="${esc(purl(t))}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t)}</span><span class="a">${esc(a).replace(me,'<b>'+me+'</b>')}</span><span class="v">${esc(v)}</span></div></li>`).join('');
+filters($('pf'),[['all','All'],['jour','Journal articles'],['conf','Conference papers'],['pre','Preprints'],['mag','Magazine and talks']],k=>document.querySelectorAll('.pubs li').forEach(el=>el.hidden=!(k==='all'||el.dataset.k===k)));
+
+const path=[
+ ['Until 2017','I started with images and code','My B.Tech in computer science and engineering ended with a thesis on detecting brain tumors in MRI images, with a lot of image processing in MATLAB. An ear-based biometric system became my first paper.'],
+ ['2017 to 2020','I built banking software','At Cognizant I spent three years developing and upgrading Pega applications for a banking client, earned my Pega certification, and led usability testing across 250+ use cases.'],
+ ['2021 to 2023','I moved to the US to study the people behind the screen','At Oregon State I did a master\u2019s in human-computer interaction. My thesis found software bugs that disadvantage students from low socioeconomic backgrounds, and I drafted two surveys that measure socioeconomic status.'],
+ ['2022 to 2023','I took inclusive design to national ID systems','At MOSIP our GenderMag sessions showed the team the design served only half the people it was meant for, and they updated it.'],
+ ['2023 to now','I build the evidence behind funding decisions','In Oregon State\u2019s research office I run programs for faculty and build the pipelines, dashboards and AI agents leadership uses to decide next year\u2019s funding.'],
+ ['Next','I want to be in the room where products are decided','I\u2019m looking for a role where research decides which features get built, fixed or dropped, especially in products for small businesses and underserved communities.']
+];
+$('path').innerHTML=path.map(([y,h,p],i)=>`<div class="stop${i===path.length-1?' next':''}"><span class="y">${esc(y)}</span><div><h3>${esc(h)}</h3><p>${esc(p)}</p></div></div>`).join('');
+
+const traits=[
+ ['I go deep before I direct','I\u2019d rather understand the work myself before I ask anyone else to do it, so I get my hands into the data, the code and the interviews.'],
+ ['I speak engineer and researcher','Three years of shipping code means I can turn a finding into a requirement an engineering team can actually build.'],
+ ['I use AI to scale the slow parts','I build pipelines and AI agents that take the manual work out of reporting, so more time goes to the people we\u2019re designing for.']
+];
+$('traits').innerHTML=traits.map(([h,p])=>`<div class="card"><h3>${esc(h)}</h3><p style="margin:0">${esc(p)}</p></div>`).join('');
+
+const cb=$('copybio');
+cb.addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('biotext').textContent);cb.textContent='Copied'}catch(e){cb.textContent='Select the text to copy'}setTimeout(()=>cb.textContent='Copy bio',2200)});
 }
 </script>
 </body>
